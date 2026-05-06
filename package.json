@@ -1,6 +1,6 @@
 {
   "name": "pdf-qdf-source-edit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Inspect and patch qpdf QDF page text source programs.",
   "type": "module",
   "license": "MIT",
@@ -19,6 +19,10 @@
     ".": {
       "types": "./src/index.d.ts",
       "import": "./src/index.js"
+    },
+    "./node": {
+      "types": "./src/node.d.ts",
+      "import": "./src/node.js"
     }
   },
   "types": "./src/index.d.ts",

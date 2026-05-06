@@ -49,7 +49,6 @@ export type RunQpdfBytesOptions = {
 };
 
 export function parsePdfObjects(qdf: string): Map<string, QdfObject>;
-export function decompressQdfStreams(qdf: string): string;
 
 export function parseContentStreamOperators(streamText: string): ContentStreamOperator[];
 export function inspectQdfPageSourceProgram(qdf: string, options?: { pageNum?: number; page?: number }): any;

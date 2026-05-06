@@ -24,7 +24,6 @@ import {
   inspectQdfPageSourceProgram,
   parseContentStreamOperators,
   parsePdfObjects,
-  decompressQdfStreams,
   planQdfTextReplacement,
   applyQdfPatch,
   repairQdfStreamLengths,
@@ -36,11 +35,17 @@ import {
 
 `parsePdfObjects(qdf)` returns a `Map` of indirect objects keyed by refs such as `3 0 R`.
 
-`decompressQdfStreams(qdf)` decompresses any Flate-encoded streams in the QDF, returning a modified QDF string with uncompressed streams.
-
 `parseContentStreamOperators(stream)` is a small content-stream tokenizer/parser intended for direct package tests and diagnostics around text operators such as `Tj`, `TJ`, `'`, and `"`.
 
 `planQdfTextReplacement(qdf, options)` and `applyQdfPatch(qdf, plan)` are early low-level write APIs. They operate on QDF strings and text ranges, not on application-specific state.
+
+### Node-only helpers
+
+```js
+import { decompressQdfStreams } from 'pdf-qdf-source-edit/node';
+```
+
+`decompressQdfStreams(qdf)` decompresses any Flate-encoded streams in the QDF, returning a modified QDF string with uncompressed streams. This helper imports `node:zlib` and is intentionally kept out of the browser-clean main entrypoint.
 
 ### Optional qpdf runner
 

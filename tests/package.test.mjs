@@ -4,9 +4,11 @@ import {
   inspectQdfPageSourceProgram,
   parseContentStreamOperators,
   parsePdfObjects,
-  decompressQdfStreams,
   planQdfTextReplacement
 } from '../src/index.js';
+import {
+  decompressQdfStreams
+} from '../src/node.js';
 
 const contentStream = [
   'BT',

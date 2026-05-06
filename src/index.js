@@ -1,6 +1,5 @@
 export {
-  parsePdfObjects,
-  decompressQdfStreams
+  parsePdfObjects
 } from './qdfObjects.js';
 
 export {
