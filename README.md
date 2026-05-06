@@ -59,6 +59,14 @@ const qdfBytes = await runQpdfBytes({
 
 `workerUrl`, `qpdfJsUrl`, and `wasmUrl` are required. Resolve them in the host app or bundler; this package does not assume `node_modules` paths at runtime.
 
+## Examples
+
+This repository includes a tiny QDF-style PDF fixture in `examples/simple-qdf.pdf`.
+
+```bash
+node examples/inspect-simple.mjs
+```
+
 ## Current Limits
 
 - Designed for QDF/uncompressed content streams, not arbitrary compressed PDFs.
