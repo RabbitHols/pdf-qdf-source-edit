@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on Keep a Changelog, and this project follows semantic versioning.
 
+## [0.1.2] - 2026-05-06
+
+### Changed
+
+- Updated the `qpdf-run` dependency range to `^0.2.0` so host apps can use the package's bundler-safe worker/runtime/WASM asset exports.
+
 ## [0.1.1] - 2026-05-06
 
 ### Changed
